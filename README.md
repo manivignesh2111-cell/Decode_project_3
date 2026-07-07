@@ -194,7 +194,6 @@ B.Tech – Computer Science and Engineering
 - Python
 - Power BI
 
-GitHub: https://github.com/YOUR_GITHUB_USERNAME
 
 LinkedIn: https://www.linkedin.com/in/vumnabad-vignesh-463132346/
 
